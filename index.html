@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHM & Energy Conservation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        details summary {
+            list-style: none;
+            cursor: pointer;
+        }
+        details summary::-webkit-details-marker {
+            display: none;
+        }
+        details[open] summary .chevron {
+            transform: rotate(180deg);
+        }
+        .math-block {
+            background: rgba(15, 23, 42, 0.8);
+            padding: 1rem;
+            border-radius: 0.5rem;
+            border-left: 4px solid #38bdf8;
+            margin: 1rem 0;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .highlight {
+            color: #38bdf8;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen py-10 px-4">
+    <div class="max-w-4xl mx-auto">
+        <!-- Header -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400">
+                Simple Harmonic Motion & Energy Conservation
+            </h1>
+            <p class="text-slate-400 text-lg">Comprehensive Study Guide & Presentation Scripts</p>
+        </header>
+
+        <!-- Topic Breakdown -->
+        <section class="glass-card rounded-2xl p-8 mb-8 shadow-2xl">
+            <h2 class="text-2xl font-bold mb-6 flex items-center">
+                <span class="mr-3">🔹</span> Topic Breakdown
+            </h2>
+            <ol class="space-y-3 text-slate-300">
+                <li class="flex items-center"><span class="bg-blue-500/20 text-blue-400 w-8 h-8 rounded-full flex items-center justify-center mr-3 font-bold">1</span> Introduction to Simple Harmonic Motion (SHM)</li>
+                <li class="flex items-center"><span class="bg-blue-500/20 text-blue-400 w-8 h-8 rounded-full flex items-center justify-center mr-3 font-bold">2</span> Mathematical Description of SHM (Equations & Graphs)</li>
+                <li class="flex items-center"><span class="bg-blue-500/20 text-blue-400 w-8 h-8 rounded-full flex items-center justify-center mr-3 font-bold">3</span> Velocity and Acceleration in SHM</li>
+                <li class="flex items-center"><span class="bg-blue-500/20 text-blue-400 w-8 h-8 rounded-full flex items-center justify-center mr-3 font-bold">4</span> Energy in SHM (Kinetic & Potential Energy)</li>
+                <li class="flex items-center"><span class="bg-blue-500/20 text-blue-400 w-8 h-8 rounded-full flex items-center justify-center mr-3 font-bold">5</span> Energy Conservation & Real-Life Applications</li>
+            </ol>
+        </section>
+
+        <!-- Interactive Toggles -->
+        <div class="space-y-6">
+            
+            <!-- Speaker 1 -->
+            <details class="glass-card rounded-xl overflow-hidden transition-all duration-300 group">
+                <summary class="p-6 flex justify-between items-center hover:bg-white/5 transition-colors">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-2xl">🎤</span>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">1. Introduction to SHM</h3>
+                            <p class="text-sm text-slate-400">Speaker 1 – ~3 minutes</p>
+                        </div>
+                    </div>
+                    <svg class="chevron w-6 h-6 text-slate-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </summary>
+                <div class="p-8 pt-2 border-t border-white/5 text-slate-300 leading-relaxed">
+                    <p class="mb-4">Good morning everyone. Today we are going to discuss <em>Simple Harmonic Motion and Energy Conservation in Oscillations.</em></p>
+                    <p class="mb-4">First, let’s understand what motion is. Motion simply means a change in position over time. But not all motion is the same. Some motions repeat themselves in a regular pattern—this is called <em>periodic motion</em>.</p>
+                    <p class="mb-4">Now, a very special type of periodic motion is called <em>Simple Harmonic Motion</em>, or SHM.</p>
+                    <p class="mb-4 text-white font-medium italic">SHM is defined as a type of motion where the restoring force acting on an object is directly proportional to its displacement from the equilibrium position, and always directed towards that equilibrium.</p>
+                    <p class="mb-2">Let’s break that down:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li><span class="highlight">Equilibrium position</span>: This is the central position where the object would stay if no forces acted on it.</li>
+                        <li><span class="highlight">Displacement</span>: How far the object moves away from that position.</li>
+                        <li><span class="highlight">Restoring force</span>: A force that pulls or pushes the object back toward equilibrium.</li>
+                    </ul>
+                    <p class="mb-2">Examples of SHM include:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>A mass attached to a spring</li>
+                        <li>A simple pendulum (for small angles)</li>
+                        <li>Vibrations of a tuning fork</li>
+                    </ul>
+                    <p class="mb-4">Imagine stretching a spring and releasing it. It doesn’t just stop—it moves back and forth. This repeating motion is SHM.</p>
+                    <p class="mb-2">Two important terms:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li><span class="highlight">Amplitude (A)</span>: Maximum displacement from equilibrium</li>
+                        <li><span class="highlight">Time Period (T)</span>: Time taken for one complete oscillation</li>
+                    </ul>
+                    <p class="mb-4">In summary, SHM is a smooth, repetitive motion where a restoring force always acts to bring the object back to its center.</p>
+                    <p class="mt-6 text-sm italic text-blue-400">Now, my teammate will explain the mathematical description of SHM.</p>
+                </div>
+            </details>
+
+            <!-- Speaker 2 -->
+            <details class="glass-card rounded-xl overflow-hidden transition-all duration-300 group">
+                <summary class="p-6 flex justify-between items-center hover:bg-white/5 transition-colors">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-2xl">🎤</span>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">2. Mathematical Description</h3>
+                            <p class="text-sm text-slate-400">Speaker 2 – ~3 minutes</p>
+                        </div>
+                    </div>
+                    <svg class="chevron w-6 h-6 text-slate-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </summary>
+                <div class="p-8 pt-2 border-t border-white/5 text-slate-300 leading-relaxed">
+                    <p class="mb-4">Thank you.</p>
+                    <p class="mb-4">Now let’s look at how we mathematically describe Simple Harmonic Motion.</p>
+                    <p class="mb-4">The displacement of an object in SHM can be expressed using this equation:</p>
+                    <div class="math-block text-center text-xl text-blue-400">
+                        x(t) = A cos(ωt + φ)
+                    </div>
+                    <p class="mb-2 italic">Where:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li><strong>x(t)</strong> is displacement at time t</li>
+                        <li><strong>A</strong> is amplitude</li>
+                        <li><strong>ω (omega)</strong> is angular frequency</li>
+                        <li><strong>φ (phi)</strong> is phase constant</li>
+                    </ul>
+                    <p class="mb-4">Angular frequency is related to time period by:</p>
+                    <div class="math-block text-center text-lg">
+                        ω = 2π / T
+                    </div>
+                    <p class="mb-4">This equation tells us that SHM follows a cosine or sine wave pattern. If we draw a graph of displacement vs time:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>It forms a smooth wave</li>
+                        <li>The motion repeats regularly</li>
+                        <li>The maximum and minimum points represent amplitude</li>
+                    </ul>
+                    <p class="mb-2">Important observations:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>At maximum displacement → object stops momentarily</li>
+                        <li>At equilibrium → object moves fastest</li>
+                    </ul>
+                    <p class="mb-4 italic">Also, SHM is governed by this key condition:</p>
+                    <div class="math-block text-center text-xl text-blue-400">
+                        F = -kx
+                    </div>
+                    <p class="mb-2">This means:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>Force is proportional to displacement</li>
+                        <li>Negative sign means force acts in opposite direction</li>
+                    </ul>
+                    <p class="mt-6 text-sm italic text-blue-400">Next, we will explore how velocity and acceleration behave in SHM.</p>
+                </div>
+            </details>
+
+            <!-- Speaker 3 -->
+            <details class="glass-card rounded-xl overflow-hidden transition-all duration-300 group">
+                <summary class="p-6 flex justify-between items-center hover:bg-white/5 transition-colors">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-2xl">🎤</span>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">3. Velocity & Acceleration</h3>
+                            <p class="text-sm text-slate-400">Speaker 3 – ~3 minutes</p>
+                        </div>
+                    </div>
+                    <svg class="chevron w-6 h-6 text-slate-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </summary>
+                <div class="p-8 pt-2 border-t border-white/5 text-slate-300 leading-relaxed">
+                    <p class="mb-4">Thank you.</p>
+                    <p class="mb-4">Now let’s understand velocity and acceleration in Simple Harmonic Motion. Velocity is the rate of change of displacement, and in SHM, it changes continuously.</p>
+                    <p class="mb-4 italic">The velocity equation is:</p>
+                    <div class="math-block text-center text-xl text-blue-400">
+                        v = ±ω√(A² − x²)
+                    </div>
+                    <p class="mb-2 italic">Key points:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>Velocity is <span class="highlight">maximum at equilibrium</span></li>
+                        <li>Velocity is <span class="highlight">zero at maximum displacement</span></li>
+                    </ul>
+                    <p class="mb-4">This makes sense—at the turning points, the object stops briefly before changing direction.</p>
+                    <p class="mb-4 italic">Now, acceleration in SHM is given by:</p>
+                    <div class="math-block text-center text-xl text-blue-400">
+                        a = -ω²x
+                    </div>
+                    <p class="mb-2 italic">It tells us:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>Acceleration is proportional to displacement</li>
+                        <li>Always directed toward equilibrium</li>
+                    </ul>
+                    <p class="mb-4">So:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>At maximum displacement → acceleration is maximum</li>
+                        <li>At equilibrium → acceleration is zero</li>
+                    </ul>
+                    <p class="mb-4">This is opposite to velocity behavior. To summarize:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1 font-semibold text-white">
+                        <li>Velocity is highest at center</li>
+                        <li>Acceleration is highest at edges</li>
+                    </ul>
+                    <p class="mt-6 text-sm italic text-blue-400">This continuous exchange between velocity and acceleration leads us directly to energy changes in SHM. Now my teammate will explain energy in SHM.</p>
+                </div>
+            </details>
+
+            <!-- Speaker 4 -->
+            <details class="glass-card rounded-xl overflow-hidden transition-all duration-300 group">
+                <summary class="p-6 flex justify-between items-center hover:bg-white/5 transition-colors">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-2xl">🎤</span>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">4. Energy in SHM</h3>
+                            <p class="text-sm text-slate-400">Speaker 4 – ~3 minutes</p>
+                        </div>
+                    </div>
+                    <svg class="chevron w-6 h-6 text-slate-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </summary>
+                <div class="p-8 pt-2 border-t border-white/5 text-slate-300 leading-relaxed">
+                    <p class="mb-4">Thank you.</p>
+                    <p class="mb-4">In Simple Harmonic Motion, energy constantly changes form between kinetic energy and potential energy.</p>
+                    <p class="mb-2 font-bold text-white">Potential Energy (PE):</p>
+                    <div class="math-block text-center text-xl text-blue-400">
+                        PE = ½kx²
+                    </div>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>Maximum at extreme positions</li>
+                        <li>Zero at equilibrium</li>
+                    </ul>
+                    <p class="mb-2 font-bold text-white">Kinetic Energy (KE):</p>
+                    <div class="math-block text-center text-xl text-blue-400">
+                        KE = ½mv²
+                    </div>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>Maximum at equilibrium</li>
+                        <li>Zero at extreme points</li>
+                    </ul>
+                    <p class="mb-2">So what’s happening? When the object moves toward equilibrium:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>Potential energy decreases</li>
+                        <li>Kinetic energy increases</li>
+                    </ul>
+                    <p class="mb-2">When it moves away:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>Kinetic energy decreases</li>
+                        <li>Potential energy increases</li>
+                    </ul>
+                    <p class="mb-2">Total energy is given by:</p>
+                    <div class="math-block text-center text-xl text-blue-400">
+                        Total Energy = ½kA²
+                    </div>
+                    <p class="mb-2">Important:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>Total energy remains constant</li>
+                        <li>It depends only on amplitude</li>
+                    </ul>
+                    <p class="mt-6 text-sm italic text-blue-400">This continuous exchange is what keeps the motion going. Now let’s see how energy conservation applies in SHM.</p>
+                </div>
+            </details>
+
+            <!-- Speaker 5 -->
+            <details class="glass-card rounded-xl overflow-hidden transition-all duration-300 group">
+                <summary class="p-6 flex justify-between items-center hover:bg-white/5 transition-colors">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-2xl">🎤</span>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">5. Energy Conservation & Applications</h3>
+                            <p class="text-sm text-slate-400">Speaker 5 – ~3 minutes</p>
+                        </div>
+                    </div>
+                    <svg class="chevron w-6 h-6 text-slate-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </summary>
+                <div class="p-8 pt-2 border-t border-white/5 text-slate-300 leading-relaxed">
+                    <p class="mb-4">Thank you.</p>
+                    <p class="mb-4">One of the most important principles in physics is the <em>law of conservation of energy</em>. It states that energy cannot be created or destroyed—it can only change form.</p>
+                    <p class="mb-2 italic">In SHM, we clearly see this:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>At maximum displacement → all energy is potential</li>
+                        <li>At equilibrium → all energy is kinetic</li>
+                        <li>In between → mixture of both</li>
+                    </ul>
+                    <p class="mb-4 font-bold text-white">But the total energy always remains constant.</p>
+                    <p class="mb-4">This is why SHM continues smoothly without losing energy—<em>in ideal conditions</em>. In real life, factors like friction and air resistance cause energy loss, and the motion gradually stops. This is called <em>damped oscillation</em>.</p>
+                    <p class="mb-2">Now, let’s look at applications:</p>
+                    <ul class="list-disc ml-6 mb-4 space-y-1">
+                        <li>Clocks use pendulums for timekeeping</li>
+                        <li>Musical instruments rely on vibrations</li>
+                        <li>Car suspension systems use SHM principles</li>
+                        <li>Earthquake analysis studies oscillations</li>
+                    </ul>
+                    <p class="mb-4 italic">In conclusion: SHM is not just a theory—it’s everywhere in nature and technology. Understanding SHM helps us understand waves, sound, and even quantum physics.</p>
+                    <p class="mt-8 font-bold text-emerald-400 text-center text-xl">Thank you everyone.</p>
+                </div>
+            </details>
+
+        </div>
+
+        <footer class="mt-16 text-center text-slate-500 text-sm">
+            <p>&copy; 2024 Physics Presentation - Simple Harmonic Motion Module</p>
+        </footer>
+    </div>
+</body>
+</html>
